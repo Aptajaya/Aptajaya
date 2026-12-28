@@ -25,7 +25,7 @@
 <img height="48" alt="Roblox Studio, Lua, Blender" src="https://skillicons.dev/icons?i=robloxstudio,lua,blender">
 
 <h3>☁️ Cloud & DevOps</h3>
-<img height="48" alt="Vercel, Linux, Git, GitHub" src="https://skillicons.dev/icons?i=vercel,linux,git,github">
+<img height="48" alt="Vercel, Git, GitHub" src="https://skillicons.dev/icons?i=vercel,linux,git,github">
 
 <h3>🧰 Tools</h3>
 <img height="48" alt="Figma, VS Code, Postman, AutoCAD, Obsidian" src="https://skillicons.dev/icons?i=figma,vscode,postman,autocad,obsidian">
